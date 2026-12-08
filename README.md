@@ -1,40 +1,35 @@
-<h1 align="center">👋 Zeyad Ibrahim Hamed 👋</h1>
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Antonio&weight=600&size=45&pause=1000&color=1F8000&center=true&vCenter=true&random=false&width=435&height=100&lines=Backend+Developer" alt="Typing SVG" />
-</div>
-<img align="right" alt="CodingGIF" width="400" src="https://user-images.githubusercontent.com/57133330/188281408-c67df9ee-fd1f-4b37-833b-f02848f1ce02.gif">
+## Zeyad Ibrahim Hamed, Software Engineer
 
-- I’m currently working on **backend development using C# and .NET Framework**.
+## About Me:
 
-- I’m currently learning **advanced .NET concepts and scalable backend architecture**.
+- Software Engineer with a backend background in .NET, focused on integration and automation
+- Building RESTful APIs with ASP.NET Core, Entity Framework Core and SQL Server
+- Applying OOP, SOLID principles, Clean Code and design patterns
+- Training at NTI in SOA & Microservices and IBM's integration and automation suite
+- Interested in enterprise integration and business process automation
 
-- How to reach me **zeyadibrahimhamed@gmail.com**
+## Languages & Frameworks:
 
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" title="C#"> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt=".NET Core" title=".NET Core"> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" title="SQL Server"> |
+|:---:|:---:|:---:|
 
+## Familiar with:
 
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" height="48" alt="Java" title="Java"> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" title="C++"> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" title="MySQL"> |
+|:---:|:---:|:---:|
 
-<p align="left"><b>Connect with me:</b></p>
+## Integration & Automation:
 
-<a href="https://www.linkedin.com/in/zeyadibrahimhamed" target="_blank">
-  <img src="https://img.shields.io/badge/-Linkedin-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/>
-</a>
-<a href="https://www.hackerrank.com/zeyad0hamed1" target="_blank">
-  <img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white"/>
-</a>
+`IBM App Connect Enterprise` `IBM MQ` `IBM API Connect` `webMethods` `IBM BAW` `IBM ODM` `IBM FileNet`
 
+## Education:
 
-### Languages and Tools:
+- Bachelor of Computer Science, Misr Higher Institute for Engineering and Technology in Mansoura (2021 - 2024)
+- SOA & Microservices Track, National Telecommunication Institute (NTI) (2026 - Present)
+- .NET Web Development Diploma, Route Academy (2026 - Present)
 
-![C#](https://img.shields.io/badge/-C%23-05122A?style=flat&logo=csharp)&nbsp;
-![.NET](https://img.shields.io/badge/-.NET-05122A?style=flat&logo=dotnet)&nbsp;
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-05122A?style=flat&logo=microsoft-sql-server)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazonaws)&nbsp;
-![HTML5](https://img.shields.io/badge/-HTML5-05122A?style=flat&logo=html5)&nbsp;
-![CSS3](https://img.shields.io/badge/-CSS3-05122A?style=flat&logo=css3&logoColor=1572B6)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=cplusplus)&nbsp;
-![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux)&nbsp;
+## Connect with me:
 
-
-
-
+[![LinkedIn](https://img.shields.io/badge/Zeyad_Hamed-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/zeyadibrahimhamed/)
+[![GitHub](https://img.shields.io/badge/ZeyadHamed16-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZeyadHamed16)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zeyadibrahimhamed@gmail.com)
